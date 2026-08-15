@@ -1,3 +1,5 @@
+
+
 # VRF
 This repository contains basic code for verifiable random function (vrf.go), and a simple selection mechanism (sortition.go).
 
@@ -5,7 +7,7 @@ Note that this vrf implementation is originally from Yahoo's work (2017, Apache 
 
 In this repository, I modified it because 1) it was far away from the go convention (though I'm not good at the convention), 2) it was not good for utilizing vrf output for cryptographic sortition or selection mechanisms in blockchain technologies.
 
-This is the change log: 1) All the function names were changed to be carmelCase instead of snake_case. 2) All the functions became private except Prove(), Hash(), Verify(). 3) Prove() function now returns not only proof(pi) but also vrf output so that users can easily use them without calling Hash() function.
+This is the change log: 1) All the function names were changed to be camelCase instead of snake_case. 2) All the functions became private except Prove(), Hash(), Verify(). 3) Prove() function now returns not only proof(pi) but also vrf output so that users can easily use them without calling Hash() function.
 
 In addition, I made a simple selection mechanism (this can be called a kind of cryptographic sortition). This may help you to understand how to use vrf output. For more details, [click here](https://github.com/yoseplee/vrf#3-a-simple-selection-mechanism).
 
